@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whosaid"
+version = "0.1.0"
+description = "A lightweight, CPU-only library for speaker-attributed transcription using enrolled voice profiles."
+readme = "README.md"
+keywords = ["whisper", "diarization", "onnx", "cpu", "transcription"]
+requires-python = ">=3.9"
+license = "MIT"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "av",
+    "numpy",
+    "faster-whisper",
+    "sherpa-onnx",
+]
